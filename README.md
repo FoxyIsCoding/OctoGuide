@@ -2,6 +2,9 @@
 
 Haii :3 I made this project in my free time to improve my 3D printer and to make it more "smart".. anddd I decided to make the entire journey documented here for anyone as inspiration or just showcase.. This guide doesn't have the 1:1 tutorials, its just to show whats capable in the world of tech; if ya interested enough to try this project yourself I recommend either trying it on your own or find tutorials elsewhere as this guide contains mostly the topics and capabilities rather than detailed tutorials.
 
+![Thmm](/images/IMG_20251206_125522347.jpg)
+
+
 This project showcases what I myself made and while journaling that I also provide quick instructions/guides. It has everything from setting up the computer, remote control, phone app, custom slicer app, better printer display, VPN and few more stuff too.. imo it has all the cool stuff about OctoPrint thats really nice to check out. Well if ya wanna read more scroll slowly as this goes from start to finish :3.
 
 ## Plan/Idea
@@ -21,7 +24,8 @@ I chose the Pi 5 for myself tho you can use any other supported board.. The Pi5 
 #### OS installation
 Well the installation progress is quite simple.. I just took an SD card ( I think its like 8gb needed but I recommend 16-32gb or more depends on your needs) , slapped it in my PC, opened the official Pi Imager and then selected OctoPrint from the image app due to the fact that its already added in the Pi Imager.. Then i waited and when it was done I inserted it to my Pi 5.
 
-[Keep in mind] You have to configure WiFi in the imager if ya dont plan on using the Ethernet connection or use the gui/terminal later on for connecting to WiFi.. I'm using ethernet so no need for that step. Nextly start the pi, boot it up and then when its ready and connected to internet go on your PC or phone doesn't matter and enter the IP address of your PI or to "http://octopi.local/" if ya set that up in the Pi Imager...
+> [!NOTE]
+>  You have to configure WiFi in the imager if ya dont plan on using the Ethernet connection or use the gui/terminal later on for connecting to WiFi.. I'm using ethernet so no need for that step. Nextly start the pi, boot it up and then when its ready and connected to internet go on your PC or phone doesn't matter and enter the IP address of your PI or to "http://octopi.local/" if ya set that up in the Pi Imager...
 
 #### Printer setup
 Well I can't really help here but when ya boot it first time you will have to register and then fill a bunch of info about your printer or use the few presets that are there.. Sadly my printer, anycubic kobra 2 neo wasnt there so I had to manually fill in the info like build place size, nozzle extrusion, nozzle temp, printer speed etc. Then its nearly done.. It might show you few stuff but ye you can just connect your printer using the USB port to your Pi.. This guide is really simple but its more for the idea what is possible rather than showing you step by step guide.. If youre intrested in this you can try to figure it yourself, try this tutorial or find some online on youtube or sum...
@@ -93,3 +97,7 @@ I myself went with a WaveShare 7" display iirc but you can use anything you like
 Well I got the display, the PI and the PCB for the display :3 This means that I can finally assemble it all together in one.. and with that I'm ending this guide as of it is.. There would be 1 more journal as Intro but I don't know if I will continue. This is not a 1:1 guide but rather a showcase what the power of being bored and having too much time can do lmfao :3..
 
 There are more cool stuff that you can make but I didn't find time for that or just don't need them. Well anyways here are the finished pictures of the PI ye and with that I end this journey.. Thanks :3..
+
+![h](/images/IMG_20251206_125526120.jpg)
+![h](/images/IMG_20251206_125527689.jpg)
+![h](/images/IMG_20251206_125634278.jpg)
